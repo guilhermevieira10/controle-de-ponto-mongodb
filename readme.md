@@ -59,7 +59,7 @@ Nenhuma configuração prévia é necessária. O script de migração e o progra
 
 Abra o arquivo src/main/java/com/projetoponto/MigracaoC2paraC3.java.
 
-Encontre a linha: private static final String MYSQL_PASSWORD = "sua_senha_mysql_aqui";
+Encontre a linha: private static final String MYSQL_PASSWORD = "root";
 
 Altere "sua_senha_mysql_aqui" para a senha real do seu usuário root do MySQL.
 
